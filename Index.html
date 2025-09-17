@@ -4,756 +4,903 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tabla de Etiquetas HTML (102)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2 {
+            text-align: center;
+            color: #333;
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        hr {
+            border: 0;
+            height: 2px;
+            background: #ddd;
+            margin: 20px 0;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tr:hover {
+            background-color: #e0f7fa;
+        }
+        @media (max-width: 768px) {
+            table {
+                font-size: 14px;
+            }
+            th, td {
+                padding: 8px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1><center>---102 Etiquetas HTML ----</center></h1>
-    <p>Etiquetas organizadas por categoría para una búsqueda  rápida y sencilla.</p>
-    <hr>
+    <header>
+        <h1>102 Etiquetas HTML</h1>
+        <p>Etiquetas organizadas por categoría para una búsqueda rápida y sencilla.</p>
+        <hr>
+    </header>
+
+    <section class="section">
+        <h2>1. Estructura Básica del Documento</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;html&gt;</td>
+                    <td>Elemento raíz que envuelve todo el documento.</td>
+                    <td>&lt;html lang="es"&gt;...&lt;/html&gt;</td>
+                    <td>El atributo lang es crucial para la accesibilidad y el SEO.</td>
+                </tr>
+                <tr>
+                    <td>&lt;head&gt;</td>
+                    <td>Contiene metadatos, título, estilos, scripts.</td>
+                    <td>&lt;head&gt;&lt;title&gt;Mi Página&lt;/title&gt;&lt;/head&gt;</td>
+                    <td>No es visible en la página.</td>
+                </tr>
+                <tr>
+                    <td>&lt;body&gt;</td>
+                    <td>Contiene todo el contenido visible del sitio.</td>
+                    <td>&lt;body&gt;&lt;p&gt;Hola mundo&lt;/p&gt;&lt;/body&gt;</td>
+                    <td>Es un hijo directo de &lt;html&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;title&gt;</td>
+                    <td>Define el título que se muestra en la pestaña del navegador.</td>
+                    <td>&lt;title&gt;Inicio&lt;/title&gt;</td>
+                    <td>Obligatorio en cada página.</td>
+                </tr>
+                <tr>
+                    <td>&lt;base&gt;</td>
+                    <td>Establece una URL base para todos los enlaces relativos.</td>
+                    <td>&lt;base href="/recursos/"&gt;</td>
+                    <td>Solo uno por documento.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>2. Metadatos y Recursos Externos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;meta&gt;</td>
+                    <td>Define metadatos como codificación, descripción, viewport.</td>
+                    <td>&lt;meta charset="UTF-8"&gt;</td>
+                    <td>Esencial para SEO y diseño responsive.</td>
+                </tr>
+                <tr>
+                    <td>&lt;link&gt;</td>
+                    <td>Enlaza recursos externos como CSS, favicons, precargas.</td>
+                    <td>&lt;link rel="stylesheet" href="estilo.css"&gt;</td>
+                    <td>También usado para iconos y fuentes.</td>
+                </tr>
+                <tr>
+                    <td>&lt;style&gt;</td>
+                    <td>Inserta estilos CSS internos.</td>
+                    <td>&lt;style&gt; p { color: red; } &lt;/style&gt;</td>
+                    <td>Preferible usar archivos externos para mejor organización.</td>
+                </tr>
+                <tr>
+                    <td>&lt;script&gt;</td>
+                    <td>Inserta o referencia código JavaScript.</td>
+                    <td>&lt;script src="app.js"&gt;&lt;/script&gt;</td>
+                    <td>Utilizar los atributos defer o async para mejorar el rendimiento.</td>
+                </tr>
+                <tr>
+                    <td>&lt;noscript&gt;</td>
+                    <td>Muestra contenido si JavaScript está desactivado.</td>
+                    <td>&lt;noscript&gt;Activa JS&lt;/noscript&gt;</td>
+                    <td>Importante para la accesibilidad.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>3. Contenido de Texto</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;p&gt;</td>
+                    <td>Define un párrafo de texto.</td>
+                    <td>&lt;p&gt;Este es un párrafo.&lt;/p&gt;</td>
+                    <td>Es el bloque básico de texto.</td>
+                </tr>
+                <tr>
+                    <td>&lt;h1&gt; a &lt;h6&gt;</td>
+                    <td>Encabezados jerárquicos (h1 = más importante).</td>
+                    <td>&lt;h1&gt;Título principal&lt;/h1&gt;</td>
+                    <td>Clave para SEO y lectores de pantalla.</td>
+                </tr>
+                <tr>
+                    <td>&lt;br&gt;</td>
+                    <td>Salto de línea simple.</td>
+                    <td>Primera línea&lt;br&gt;Segunda línea</td>
+                    <td>No debe usarse para crear espacios entre párrafos.</td>
+                </tr>
+                <tr>
+                    <td>&lt;hr&gt;</td>
+                    <td>Línea horizontal que separa secciones temáticas.</td>
+                    <td>&lt;hr&gt;</td>
+                    <td>Representa un cambio de tema o sección en el contenido.</td>
+                </tr>
+                <tr>
+                    <td>&lt;span&gt;</td>
+                    <td>Contenedor en línea para estilo o scripts.</td>
+                    <td>&lt;span class="resaltado"&gt;Texto&lt;/span&gt;</td>
+                    <td>No tiene un significado semántico propio.</td>
+                </tr>
+                <tr>
+                    <td>&lt;div&gt;</td>
+                    <td>Contenedor genérico en bloque.</td>
+                    <td>&lt;div class="caja"&gt;Contenido&lt;/div&gt;</td>
+                    <td>Muy usado para aplicar estilos CSS o agrupar elementos con JavaScript.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>4. Formato de Texto y Énfasis</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;strong&gt;</td>
+                    <td>Énfasis fuerte (semántico).</td>
+                    <td>&lt;strong&gt;Importante&lt;/strong&gt;</td>
+                    <td>Es la mejor etiqueta para dar importancia a un texto para la accesibilidad.</td>
+                </tr>
+                <tr>
+                    <td>&lt;em&gt;</td>
+                    <td>Énfasis en cursiva (semántico).</td>
+                    <td>&lt;em&gt;Destacado&lt;/em&gt;</td>
+                    <td>Es interpretado como una voz enfática o un matiz diferente.</td>
+                </tr>
+                <tr>
+                    <td>&lt;b&gt;</td>
+                    <td>Negrita sin énfasis semántico.</td>
+                    <td>&lt;b&gt;Texto en negrita&lt;/b&gt;</td>
+                    <td>Uso visual, no se recomienda para indicar importancia.</td>
+                </tr>
+                <tr>
+                    <td>&lt;i&gt;</td>
+                    <td>Cursiva sin énfasis.</td>
+                    <td>&lt;i&gt;Pensamiento&lt;/i&gt;</td>
+                    <td>Ideal para nombres científicos, palabras extranjeras o pensamientos.</td>
+                </tr>
+                <tr>
+                    <td>&lt;u&gt;</td>
+                    <td>Subrayado.</td>
+                    <td>&lt;u&gt;Subrayado&lt;/u&gt;</td>
+                    <td>Evitar su uso, ya que puede confundirse con un enlace.</td>
+                </tr>
+                <tr>
+                    <td>&lt;small&gt;</td>
+                    <td>Texto secundario (notas, derechos).</td>
+                    <td>&lt;small&gt;© 2025&lt;/small&gt;</td>
+                    <td>Semánticamente indica que el contenido es de menor importancia.</td>
+                </tr>
+                <tr>
+                    <td>&lt;sub&gt;</td>
+                    <td>Subíndice.</td>
+                    <td>H&lt;sub&gt;2&lt;/sub&gt;O</td>
+                    <td>Usado comúnmente en fórmulas químicas.</td>
+                </tr>
+                <tr>
+                    <td>&lt;sup&gt;</td>
+                    <td>Superíndice.</td>
+                    <td>x&lt;sup&gt;2&lt;/sup&gt;</td>
+                    <td>Usado en matemáticas o para indicar fechas como 1er.</td>
+                </tr>
+                <tr>
+                    <td>&lt;mark&gt;</td>
+                    <td>Resalta texto relevante.</td>
+                    <td>&lt;mark&gt;Búsqueda encontrada&lt;/mark&gt;</td>
+                    <td>Visualmente se muestra con un fondo amarillo.</td>
+                </tr>
+                <tr>
+                    <td>&lt;del&gt;</td>
+                    <td>Texto eliminado.</td>
+                    <td>&lt;del&gt;$20&lt;/del&gt; $15</td>
+                    <td>Muestra cambios en un documento.</td>
+                </tr>
+                <tr>
+                    <td>&lt;ins&gt;</td>
+                    <td>Texto insertado.</td>
+                    <td>&lt;ins&gt;Nuevo producto&lt;/ins&gt;</td>
+                    <td>Complementa a &lt;del&gt; para mostrar ediciones.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>5. Enlaces e Hipervínculos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;a&gt;</td>
+                    <td>Crea un hipervínculo.</td>
+                    <td>&lt;a href="https://example.com"&gt;Ir al sitio&lt;/a&gt;</td>
+                    <td>Usa target="_blank" para abrir el enlace en una nueva pestaña.</td>
+                </tr>
+                <tr>
+                    <td>&lt;area&gt;</td>
+                    <td>Define un área en un mapa de imagen.</td>
+                    <td>&lt;area shape="rect" coords="34,44,270,350" href="computadora.htm"&gt;</td>
+                    <td>Siempre debe estar dentro de la etiqueta &lt;map&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;map&gt;</td>
+                    <td>Define un mapa de imagen del lado del cliente.</td>
+                    <td>&lt;map name="planetmap"&gt;&lt;/map&gt;</td>
+                    <td>Se utiliza junto con la etiqueta &lt;img&gt; y el atributo usemap.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>6. Imágenes y Multimedia</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;img&gt;</td>
+                    <td>Inserta una imagen.</td>
+                    <td>&lt;img src="foto.jpg" alt="Descripción de la foto"&gt;</td>
+                    <td>El atributo alt es obligatorio para la accesibilidad.</td>
+                </tr>
+                <tr>
+                    <td>&lt;figure&gt;</td>
+                    <td>Agrupa contenido autónomo (imagen, vídeo, etc.).</td>
+                    <td>&lt;figure&gt;&lt;img src="..."&gt;&lt;figcaption&gt;...&lt;/figcaption&gt;&lt;/figure&gt;</td>
+                    <td>Mejora la semántica al agrupar contenido y su leyenda.</td>
+                </tr>
+                <tr>
+                    <td>&lt;figcaption&gt;</td>
+                    <td>Leyenda para &lt;figure&gt;.</td>
+                    <td>&lt;figcaption&gt;Retrato familiar&lt;/figcaption&gt;</td>
+                    <td>Es opcional, pero útil para describir el contenido.</td>
+                </tr>
+                <tr>
+                    <td>&lt;picture&gt;</td>
+                    <td>Contenedor para múltiples fuentes de imagen para diseño adaptable.</td>
+                    <td>&lt;picture&gt; &lt;source media="..." srcset="..."&gt; &lt;img src="..."&gt; &lt;/picture&gt;</td>
+                    <td>Ideal para diseño responsivo.</td>
+                </tr>
+                <tr>
+                    <td>&lt;video&gt;</td>
+                    <td>Inserta un reproductor de vídeo.</td>
+                    <td>&lt;video controls&gt;&lt;source src="vid.mp4"&gt;&lt;/video&gt;</td>
+                    <td>Soporta subtítulos con la etiqueta &lt;track&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;audio&gt;</td>
+                    <td>Inserta un reproductor de audio.</td>
+                    <td>&lt;audio controls&gt;&lt;source src="sonido.mp3"&gt;&lt;/audio&gt;</td>
+                    <td>Formatos comunes son MP3, WAV, OGG.</td>
+                </tr>
+                <tr>
+                    <td>&lt;source&gt;</td>
+                    <td>Fuente alternativa para &lt;audio&gt; o &lt;video&gt;.</td>
+                    <td>&lt;source src="video.webm" type="video/webm"&gt;</td>
+                    <td>Permite compatibilidad multiformato.</td>
+                </tr>
+                <tr>
+                    <td>&lt;track&gt;</td>
+                    <td>Agrega subtítulos o descripciones a un vídeo.</td>
+                    <td>&lt;track kind="subtitles" srclang="es" src="sub.vtt"&gt;</td>
+                    <td>Requiere un archivo `.vtt`.</td>
+                </tr>
+                <tr>
+                    <td>&lt;canvas&gt;</td>
+                    <td>Área para dibujar gráficos con JavaScript.</td>
+                    <td>&lt;canvas id="lienzo"&gt;&lt;/canvas&gt;</td>
+                    <td>Usado en juegos y visualizaciones de datos.</td>
+                </tr>
+                <tr>
+                    <td>&lt;svg&gt;</td>
+                    <td>Gráfico vectorial incrustado.</td>
+                    <td>&lt;svg width="100" height="100"&gt;&lt;circle cx="50" cy="50" r="40"/&gt;&lt;/svg&gt;</td>
+                    <td>Los gráficos vectoriales son escalables y editables con CSS/JS.</td>
+                </tr>
+                <tr>
+                    <td>&lt;embed&gt;</td>
+                    <td>Incluye contenido externo (complementos).</td>
+                    <td>&lt;embed src="flash.swf"&gt;</td>
+                    <td>Obsoleto en muchos casos debido a problemas de seguridad y compatibilidad.</td>
+                </tr>
+                <tr>
+                    <td>&lt;object&gt;</td>
+                    <td>Inserta objetos externos (PDFs, applets).</td>
+                    <td>&lt;object data="doc.pdf" type="application/pdf"&gt;&lt;/object&gt;</td>
+                    <td>Alternativa a &lt;iframe&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;param&gt;</td>
+                    <td>Define parámetros para &lt;object&gt;.</td>
+                    <td>&lt;param name="autoplay" value="true"&gt;</td>
+                    <td>Solo se usa dentro de la etiqueta &lt;object&gt;.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>7. Listas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;ul&gt;</td>
+                    <td>Lista desordenada (viñetas).</td>
+                    <td>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</td>
+                    <td>Para listas donde el orden no importa.</td>
+                </tr>
+                <tr>
+                    <td>&lt;ol&gt;</td>
+                    <td>Lista ordenada (números, letras).</td>
+                    <td>&lt;ol start="3"&gt;&lt;li&gt;Primero&lt;/li&gt;&lt;/ol&gt;</td>
+                    <td>Usa type="A" o type="I" para cambiar el formato.</td>
+                </tr>
+                <tr>
+                    <td>&lt;li&gt;</td>
+                    <td>Elemento de lista.</td>
+                    <td>&lt;li&gt;Elemento&lt;/li&gt;</td>
+                    <td>Siempre debe estar dentro de &lt;ul&gt; o &lt;ol&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;dl&gt;</td>
+                    <td>Lista de definiciones.</td>
+                    <td>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición&lt;/dd&gt;&lt;/dl&gt;</td>
+                    <td>Para glosarios o listas de preguntas y respuestas.</td>
+                </tr>
+                <tr>
+                    <td>&lt;dt&gt;</td>
+                    <td>Término en una lista de definiciones.</td>
+                    <td>&lt;dt&gt;HTML&lt;/dt&gt;</td>
+                    <td>Parte de una lista de definiciones &lt;dl&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;dd&gt;</td>
+                    <td>Definición en una lista de definiciones.</td>
+                    <td>&lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;</td>
+                    <td>Describe el término &lt;dt&gt;.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>8. Formularios e Interacción</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;form&gt;</td>
+                    <td>Contenedor de formulario.</td>
+                    <td>&lt;form action="/enviar" method="post"&gt;...&lt;/form&gt;</td>
+                    <td>El atributo method puede ser GET o POST.</td>
+                </tr>
+                <tr>
+                    <td>&lt;input&gt;</td>
+                    <td>Campo de entrada (texto, email, etc.).</td>
+                    <td>&lt;input type="email" placeholder="tú@ejemplo.com"&gt;</td>
+                    <td>Tiene muchos tipos como: text, password, date, file, etc.</td>
+                </tr>
+                <tr>
+                    <td>&lt;textarea&gt;</td>
+                    <td>Área de texto multilínea.</td>
+                    <td>&lt;textarea rows="5"&gt;Comentario&lt;/textarea&gt;</td>
+                    <td>Ideal para entradas de texto largas.</td>
+                </tr>
+                <tr>
+                    <td>&lt;label&gt;</td>
+                    <td>Etiqueta asociada a un campo.</td>
+                    <td>&lt;label for="nombre"&gt;Nombre&lt;/label&gt;</td>
+                    <td>Mejora la accesibilidad al asociar el texto con su campo de entrada.</td>
+                </tr>
+                <tr>
+                    <td>&lt;button&gt;</td>
+                    <td>Botón interactivo.</td>
+                    <td>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</td>
+                    <td>Es preferible a &lt;input type="button"&gt; por su flexibilidad.</td>
+                </tr>
+                <tr>
+                    <td>&lt;select&gt;</td>
+                    <td>Menú desplegable.</td>
+                    <td>&lt;select&gt;&lt;option&gt;Rojo&lt;/option&gt;&lt;/select&gt;</td>
+                    <td>Se usa para selecciones de una o varias opciones.</td>
+                </tr>
+                <tr>
+                    <td>&lt;option&gt;</td>
+                    <td>Opción dentro de &lt;select&gt;.</td>
+                    <td>&lt;option value="es"&gt;Español&lt;/option&gt;</td>
+                    <td>El atributo value es lo que se envía con el formulario.</td>
+                </tr>
+                <tr>
+                    <td>&lt;optgroup&gt;</td>
+                    <td>Grupo de opciones.</td>
+                    <td>&lt;optgroup label="Frutas"&gt;&lt;option&gt;Manzana&lt;/option&gt;&lt;/optgroup&gt;</td>
+                    <td>Organiza menús desplegables largos.</td>
+                </tr>
+                <tr>
+                    <td>&lt;datalist&gt;</td>
+                    <td>Opciones sugeridas para &lt;input&gt;.</td>
+                    <td>&lt;input list="colores"&gt;&lt;datalist id="colores"&gt;&lt;option&gt;Rojo&lt;/option&gt;&lt;/datalist&gt;</td>
+                    <td>Funciona como autocompletado sin restringir la entrada.</td>
+                </tr>
+                <tr>
+                    <td>&lt;fieldset&gt;</td>
+                    <td>Agrupa campos relacionados.</td>
+                    <td>&lt;fieldset&gt;&lt;legend&gt;Login&lt;/legend&gt;...&lt;/fieldset&gt;</td>
+                    <td>Mejora la accesibilidad y la estructura del formulario.</td>
+                </tr>
+                <tr>
+                    <td>&lt;legend&gt;</td>
+                    <td>Título de un &lt;fieldset&gt;.</td>
+                    <td>&lt;legend&gt;Datos personales&lt;/legend&gt;</td>
+                    <td>Debe ser el primer elemento dentro de &lt;fieldset&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;output&gt;</td>
+                    <td>Muestra el resultado de un cálculo.</td>
+                    <td>&lt;output name="total"&gt;150&lt;/output&gt;</td>
+                    <td>Útil para mostrar valores generados por JavaScript.</td>
+                </tr>
+                <tr>
+                    <td>&lt;progress&gt;</td>
+                    <td>Barra de progreso.</td>
+                    <td>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</td>
+                    <td>Para indicar el progreso de una tarea.</td>
+                </tr>
+                <tr>
+                    <td>&lt;meter&gt;</td>
+                    <td>Medida dentro de un rango.</td>
+                    <td>&lt;meter min="0" max="100" value="80"&gt;Alto&lt;/meter&gt;</td>
+                    <td>No es para progreso, sino para un nivel (ej. uso de batería).</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>9. Elementos Semánticos HTML5 (Secciones)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;header&gt;</td>
+                    <td>Cabecera de página o sección.</td>
+                    <td>&lt;header&gt;&lt;h1&gt;Logo&lt;/h1&gt;&lt;/header&gt;</td>
+                    <td>Puede usarse varias veces en un documento.</td>
+                </tr>
+                <tr>
+                    <td>&lt;nav&gt;</td>
+                    <td>Navegación principal.</td>
+                    <td>&lt;nav&gt;&lt;a href="/"&gt;Inicio&lt;/a&gt;&lt;/nav&gt;</td>
+                    <td>Se usa para agrupar los enlaces principales.</td>
+                </tr>
+                <tr>
+                    <td>&lt;main&gt;</td>
+                    <td>Contenido principal único.</td>
+                    <td>&lt;main&gt;&lt;article&gt;...&lt;/article&gt;&lt;/main&gt;</td>
+                    <td>Solo puede haber una etiqueta &lt;main&gt; por página.</td>
+                </tr>
+                <tr>
+                    <td>&lt;article&gt;</td>
+                    <td>Contenido independiente (blog, noticia).</td>
+                    <td>&lt;article&gt;&lt;h2&gt;Título del post&lt;/h2&gt;&lt;/article&gt;</td>
+                    <td>Es autocontenido y reutilizable.</td>
+                </tr>
+                <tr>
+                    <td>&lt;section&gt;</td>
+                    <td>Sección temática.</td>
+                    <td>&lt;section&gt;&lt;h2&gt;Productos&lt;/h2&gt;&lt;/section&gt;</td>
+                    <td>Debe tener un encabezado para ser semánticamente correcto.</td>
+                </tr>
+                <tr>
+                    <td>&lt;aside&gt;</td>
+                    <td>Contenido tangencial (barra lateral, anuncio).</td>
+                    <td>&lt;aside&gt;&lt;p&gt;Promoción&lt;/p&gt;&lt;/aside&gt;</td>
+                    <td>Relacionado con el contenido principal, pero no central.</td>
+                </tr>
+                <tr>
+                    <td>&lt;footer&gt;</td>
+                    <td>Pie de página o sección.</td>
+                    <td>&lt;footer&gt;© 2025 Empresa&lt;/footer&gt;</td>
+                    <td>Puede contener información de contacto y enlaces legales.</td>
+                </tr>
+                <tr>
+                    <td>&lt;address&gt;</td>
+                    <td>Información de contacto del autor.</td>
+                    <td>&lt;address&gt;Email: info@example.com&lt;/address&gt;</td>
+                    <td>Solo se usa en el contexto de información de contacto.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>10. Tablas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;table&gt;</td>
+                    <td>Define una tabla.</td>
+                    <td>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Celda&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</td>
+                    <td>Se usa para datos estructurados, no para diseño.</td>
+                </tr>
+                <tr>
+                    <td>&lt;caption&gt;</td>
+                    <td>Título de la tabla.</td>
+                    <td>&lt;caption&gt;Lista de precios&lt;/caption&gt;</td>
+                    <td>Mejora la accesibilidad.</td>
+                </tr>
+                <tr>
+                    <td>&lt;thead&gt;</td>
+                    <td>Encabezado de la tabla.</td>
+                    <td>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</td>
+                    <td>Agrupa las filas de encabezado.</td>
+                </tr>
+                <tr>
+                    <td>&lt;tbody&gt;</td>
+                    <td>Cuerpo de la tabla.</td>
+                    <td>&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Lápiz&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</td>
+                    <td>Contenido principal de la tabla.</td>
+                </tr>
+                <tr>
+                    <td>&lt;tfoot&gt;</td>
+                    <td>Pie de la tabla (totales).</td>
+                    <td>&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;</td>
+                    <td>Puede mostrarse visualmente en la parte superior.</td>
+                </tr>
+                <tr>
+                    <td>&lt;tr&gt;</td>
+                    <td>Fila de la tabla.</td>
+                    <td>&lt;tr&gt;&lt;td&gt;Producto&lt;/td&gt;&lt;td&gt;$5&lt;/td&gt;&lt;/tr&gt;</td>
+                    <td>Debe ir dentro de &lt;thead&gt;, &lt;tbody&gt; o &lt;tfoot&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;th&gt;</td>
+                    <td>Celda de encabezado.</td>
+                    <td>&lt;th scope="col"&gt;Precio&lt;/th&gt;</td>
+                    <td>El atributo scope mejora la experiencia para los lectores de pantalla.</td>
+                </tr>
+                <tr>
+                    <td>&lt;td&gt;</td>
+                    <td>Celda de datos.</td>
+                    <td>&lt;td&gt;Valor&lt;/td&gt;</td>
+                    <td>Bloque básico de contenido en una tabla.</td>
+                </tr>
+                <tr>
+                    <td>&lt;colgroup&gt;</td>
+                    <td>Agrupa columnas.</td>
+                    <td>&lt;colgroup&gt;&lt;col span="2"&gt;&lt;/colgroup&gt;</td>
+                    <td>Útil para aplicar estilos a varias columnas a la vez.</td>
+                </tr>
+                <tr>
+                    <td>&lt;col&gt;</td>
+                    <td>Define propiedades de una columna.</td>
+                    <td>&lt;col width="100"&gt;</td>
+                    <td>Usado dentro de &lt;colgroup&gt;.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+     <hr>
+        <h2>11. Otras Etiquetas Útiles y Avanzadas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo de Uso</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>&lt;blockquote&gt;</td>
+                    <td>Cita larga con sangría.</td>
+                    <td>&lt;blockquote cite="https://example.com/fuente"&gt;...&lt;/blockquote&gt;</td>
+                    <td>El atributo cite se usa para la fuente.</td>
+                </tr>
+                <tr>
+                    <td>&lt;q&gt;</td>
+                    <td>Cita corta en línea.</td>
+                    <td>&lt;q&gt;Cita breve&lt;/q&gt;</td>
+                    <td>El navegador añade las comillas automáticamente.</td>
+                </tr>
+                <tr>
+                    <td>&lt;cite&gt;</td>
+                    <td>Título de una obra.</td>
+                    <td>&lt;cite&gt;La Odisea&lt;/cite&gt;</td>
+                    <td>No es una cita textual, sino la referencia a la obra.</td>
+                </tr>
+                <tr>
+                    <td>&lt;abbr&gt;</td>
+                    <td>Abreviatura con explicación.</td>
+                    <td>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</td>
+                    <td>Importante para la accesibilidad, ya que el lector de pantalla puede leer el título.</td>
+                </tr>
+                <tr>
+                    <td>&lt;time&gt;</td>
+                    <td>Fecha u hora.</td>
+                    <td>&lt;time datetime="2025-04-05"&gt;5 de abril&lt;/time&gt;</td>
+                    <td>Ayuda a los motores de búsqueda a entender el contenido de la fecha.</td>
+                </tr>
+                <tr>
+                    <td>&lt;data&gt;</td>
+                    <td>Asocia contenido con valor legible por máquina.</td>
+                    <td>&lt;data value="1005"&gt;Producto X&lt;/data&gt;</td>
+                    <td>Una alternativa moderna a los microdatos.</td>
+                </tr>
+                <tr>
+                    <td>&lt;wbr&gt;</td>
+                    <td>Ruptura de línea opcional.</td>
+                    <td>super&lt;wbr&gt;extraordinario</td>
+                    <td>Sugiere dónde partir una palabra muy larga.</td>
+                </tr>
+                <tr>
+                    <td>&lt;bdi&gt;</td>
+                    <td>Aísla texto con dirección diferente (RTL/LTR).</td>
+                    <td>&lt;bdi&gt;مرحبا&lt;/bdi&gt;</td>
+                    <td>Útil para la internacionalización y textos que combinan idiomas de izquierda a derecha y viceversa.</td>
+                </tr>
+                <tr>
+                    <td>&lt;bdo&gt;</td>
+                    <td>Cambia la dirección del texto.</td>
+                    <td>&lt;bdo dir="rtl"&gt;Texto&lt;/bdo&gt;</td>
+                    <td>El atributo dir puede ser "ltr" (left-to-right) o "rtl" (right-to-left).</td>
+                </tr>
+                <tr>
+                    <td>&lt;ruby&gt;</td>
+                    <td>Anotaciones para idiomas asiáticos.</td>
+                    <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;/rt&gt;&lt;/ruby&gt;</td>
+                    <td>Usado comúnmente en japonés y chino para la pronunciación.</td>
+                </tr>
+                <tr>
+                    <td>&lt;rt&gt;</td>
+                    <td>Pronunciación o anotación para &lt;ruby&gt;.</td>
+                    <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;/rt&gt;&lt;/ruby&gt;</td>
+                    <td>Parte esencial de la estructura &lt;ruby&gt;.</td>
+                </tr>
+                <tr>
+                    <td>&lt;rp&gt;</td>
+                    <td>Fallback para navegadores sin soporte &lt;ruby&gt;.</td>
+                    <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;rp&gt;(&lt;/rp&gt;&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</td>
+                    <td>Proporciona compatibilidad para navegadores antiguos.</td>
+                </tr>
+                <tr>
+                    <td>&lt;template&gt;</td>
+                    <td>Contenido inactivo para clonar con JS.</td>
+                    <td>&lt;template&gt;&lt;p&gt;Clonable&lt;/p&gt;&lt;/template&gt;</td>
+                    <td>No se muestra en la página hasta que se activa con JavaScript.</td>
+                </tr>
+                <tr>
+                    <td>&lt;slot&gt;</td>
+                    <td>Punto de inserción en componentes web.</td>
+                    <td>&lt;slot name="titulo"&gt;&lt;/slot&gt;</td>
+                    <td>Para componentes reutilizables.</td>
+                </tr>
+                <tr>
+                    <td>&lt;iframe&gt;</td>
+                    <td>Marco incrustado (página dentro de otra).</td>
+                    <td>&lt;iframe src="https://example.com"&gt;&lt;/iframe&gt;</td>
+                    <td>Utiliza los atributos title and sandbox para seguridad.</td>
+                </tr>
+                <tr>
+                    <td>&lt;details&gt;</td>
+                    <td>Widget plegable.</td>
+                    <td>&lt;details&gt;&lt;summary&gt;Más info&lt;/summary&gt;Detalles aquí.&lt;/details&gt;</td>
+                    <td>Es interactivo sin necesidad de usar JavaScript.</td>
+                </tr>
+                <tr>
+                    <td>&lt;summary&gt;</td>
+                    <td>Título de &lt;details&gt;.</td>
+                    <td>&lt;summary&gt;Haz clic&lt;/summary&gt;</td>
+                    <td>Controla la apertura y cierre del contenido.</td>
+                </tr>
+                <tr>
+                    <td>&lt;dialog&gt;</td>
+                    <td>Cuadro de diálogo modal.</td>
+                    <td>&lt;dialog open&gt;Mensaje&lt;/dialog&gt;</td>
+                    <td>Controlado con el método .showModal() en JavaScript.</td>
+                </tr>
+                <tr>
+                    <td>&lt;kbd&gt;</td>
+                    <td>Define una entrada de teclado.</td>
+                    <td>&lt;p&gt;Presiona &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;C&lt;/kbd&gt; para copiar.&lt;/p&gt;</td>
+                    <td>Útil para mostrar atajos de teclado en la documentación.</td>
+                </tr>
+                <tr>
+                    <td>&lt;samp&gt;</td>
+                    <td>Define una salida de muestra de un programa.</td>
+                    <td>&lt;p&gt;El mensaje de error es: &lt;samp&gt;Archivo no encontrado&lt;/samp&gt;.&lt;/p&gt;</td>
+                    <td>Se utiliza para mostrar texto de salida de un sistema informático.</td>
+                </tr>
+                <tr>
+                    <td>&lt;dfn&gt;</td>
+                    <td>Especifica el término que se está definiendo.</td>
+                    <td>&lt;p&gt;HTML es un &lt;dfn&gt;lenguaje de marcado&lt;/dfn&gt;.&lt;/p&gt;</td>
+                    <td>Ayuda a los navegadores a entender el propósito de la palabra.</td>
+                </tr>
+                <tr>
+                    <td>&lt;var&gt;</td>
+                    <td>Define una variable en una expresión matemática o de programación.</td>
+                    <td>&lt;p&gt;El área del círculo es &lt;var&gt;A&lt;/var&gt; = π&lt;var&gt;r&lt;/var&gt;&lt;sup&gt;2&lt;/sup&gt;.&lt;/p&gt;</td>
+                    <td>Generalmente se muestra en cursiva.</td>
+                </tr>
+                <tr>
+                    <td>&lt;s&gt;</td>
+                    <td>Define texto que ya no es correcto o relevante.</td>
+                    <td>&lt;s&gt;20% de descuento&lt;/s&gt;</td>
+                    <td>Se utiliza para indicar que un texto ha sido tachado.</td>
+                </tr>
+                <tr>
+                    <td>&lt;pre&gt;</td>
+                    <td>Define texto preformateado, preservando espacios y saltos de línea.</td>
+                    <td>&lt;pre&gt;Texto   con espacios&lt;/pre&gt;</td>
+                    <td>Útil para mostrar código o texto con formato específico.</td>
+                </tr>
+                <tr>
+                    <td>&lt;code&gt;</td>
+                    <td>Define un fragmento de código de computadora.</td>
+                    <td>&lt;code&gt;var x = 5;&lt;/code&gt;</td>
+                    <td>Usar dentro de &lt;pre&gt; para código multilínea.</td>
+                </tr>
+     
+            </tbody>
+        </table>
     
-    <h2><center>1. Estructura Básica del Documento</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;html&gt;</td>
-            <td>Elemento raíz que envuelve todo el documento.</td>
-            <td>&lt;html lang="es"&gt;...&lt;/html&gt;</td>
-            <td>El atributo lang es crucial para la accesibilidad y el SEO.</td>
-        </tr>
-        <tr>
-            <td>&lt;head&gt;</td>
-            <td>Contiene metadatos, título, estilos, scripts.</td>
-            <td>&lt;head&gt;&lt;title&gt;Mi Página&lt;/title&gt;&lt;/head&gt;</td>
-            <td>No es visible en la página.</td>
-        </tr>
-        <tr>
-            <td>&lt;body&gt;</td>
-            <td>Contiene todo el contenido visible del sitio.</td>
-            <td>&lt;body&gt;&lt;p&gt;Hola mundo&lt;/p&gt;&lt;/body&gt;</td>
-            <td>Es un hijo directo de &lt;html&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;title&gt;</td>
-            <td>Define el título que se muestra en la pestaña del navegador.</td>
-            <td>&lt;title&gt;Inicio&lt;/title&gt;</td>
-            <td>Obligatorio en cada página.</td>
-        </tr>
-        <tr>
-            <td>&lt;base&gt;</td>
-            <td>Establece una URL base para todos los enlaces relativos.</td>
-            <td>&lt;base href="/recursos/"&gt;</td>
-            <td>Solo uno por documento.</td>
-        </tr>
-    </table>
-    
-    <h2><center>2. Metadatos y Recursos Externos</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;meta&gt;</td>
-            <td>Define metadatos como codificación, descripción, viewport.</td>
-            <td>&lt;meta charset="UTF-8"&gt;</td>
-            <td>Esencial para SEO y diseño responsive.</td>
-        </tr>
-        <tr>
-            <td>&lt;link&gt;</td>
-            <td>Enlaza recursos externos como CSS, favicons, precargas.</td>
-            <td>&lt;link rel="stylesheet" href="estilo.css"&gt;</td>
-            <td>También usado para iconos y fuentes.</td>
-        </tr>
-        <tr>
-            <td>&lt;style&gt;</td>
-            <td>Inserta estilos CSS internos.</td>
-            <td>&lt;style&gt; p { color: red; } &lt;/style&gt;</td>
-            <td>Preferible usar archivos externos para mejor organización.</td>
-        </tr>
-        <tr>
-            <td>&lt;script&gt;</td>
-            <td>Inserta o referencia código JavaScript.</td>
-            <td>&lt;script src="app.js"&gt;&lt;/script&gt;</td>
-            <td>Utilizar los atributos defer o async para mejorar el rendimiento.</td>
-        </tr>
-        <tr>
-            <td>&lt;noscript&gt;</td>
-            <td>Muestra contenido si JavaScript está desactivado.</td>
-            <td>&lt;noscript&gt;Activa JS&lt;/noscript&gt;</td>
-            <td>Importante para la accesibilidad.</td>
-        </tr>
-    </table>
-    
-    <h2><center>3. Contenido de Texto</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;p&gt;</td>
-            <td>Define un párrafo de texto.</td>
-            <td>&lt;p&gt;Este es un párrafo.&lt;/p&gt;</td>
-            <td>Es el bloque básico de texto.</td>
-        </tr>
-        <tr>
-            <td>&lt;h1&gt; a &lt;h6&gt;</td>
-            <td>Encabezados jerárquicos (h1 = más importante).</td>
-            <td>&lt;h1&gt;Título principal&lt;/h1&gt;</td>
-            <td>Clave para SEO y lectores de pantalla.</td>
-        </tr>
-        <tr>
-            <td>&lt;br&gt;</td>
-            <td>Salto de línea simple.</td>
-            <td>Primera línea&lt;br&gt;Segunda línea</td>
-            <td>No debe usarse para crear espacios entre párrafos.</td>
-        </tr>
-        <tr>
-            <td>&lt;hr&gt;</td>
-            <td>Línea horizontal que separa secciones temáticas.</td>
-            <td>&lt;hr&gt;</td>
-            <td>Representa un cambio de tema o sección en el contenido.</td>
-        </tr>
-        <tr>
-            <td>&lt;span&gt;</td>
-            <td>Contenedor en línea para estilo o scripts.</td>
-            <td>&lt;span class="resaltado"&gt;Texto&lt;/span&gt;</td>
-            <td>No tiene un significado semántico propio.</td>
-        </tr>
-        <tr>
-            <td>&lt;div&gt;</td>
-            <td>Contenedor genérico en bloque.</td>
-            <td>&lt;div class="caja"&gt;Contenido&lt;/div&gt;</td>
-            <td>Muy usado para aplicar estilos CSS o agrupar elementos con JavaScript.</td>
-        </tr>
-    </table>
-    
-    <h2><center>4. Formato de Texto y Énfasis</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;strong&gt;</td>
-            <td>Énfasis fuerte (semántico).</td>
-            <td>&lt;strong&gt;Importante&lt;/strong&gt;</td>
-            <td>Es la mejor etiqueta para dar importancia a un texto para la accesibilidad.</td>
-        </tr>
-        <tr>
-            <td>&lt;em&gt;</td>
-            <td>Énfasis en cursiva (semántico).</td>
-            <td>&lt;em&gt;Destacado&lt;/em&gt;</td>
-            <td>Es interpretado como una voz enfática o un matiz diferente.</td>
-        </tr>
-        <tr>
-            <td>&lt;b&gt;</td>
-            <td>Negrita sin énfasis semántico.</td>
-            <td>&lt;b&gt;Texto en negrita&lt;/b&gt;</td>
-            <td>Uso visual, no se recomienda para indicar importancia.</td>
-        </tr>
-        <tr>
-            <td>&lt;i&gt;</td>
-            <td>Cursiva sin énfasis.</td>
-            <td>&lt;i&gt;Pensamiento&lt;/i&gt;</td>
-            <td>Ideal para nombres científicos, palabras extranjeras o pensamientos.</td>
-        </tr>
-        <tr>
-            <td>&lt;u&gt;</td>
-            <td>Subrayado.</td>
-            <td>&lt;u&gt;Subrayado&lt;/u&gt;</td>
-            <td>Evitar su uso, ya que puede confundirse con un enlace.</td>
-        </tr>
-        <tr>
-            <td>&lt;small&gt;</td>
-            <td>Texto secundario (notas, derechos).</td>
-            <td>&lt;small&gt;© 2025&lt;/small&gt;</td>
-            <td>Semánticamente indica que el contenido es de menor importancia.</td>
-        </tr>
-        <tr>
-            <td>&lt;sub&gt;</td>
-            <td>Subíndice.</td>
-            <td>H&lt;sub&gt;2&lt;/sub&gt;O</td>
-            <td>Usado comúnmente en fórmulas químicas.</td>
-        </tr>
-        <tr>
-            <td>&lt;sup&gt;</td>
-            <td>Superíndice.</td>
-            <td>x&lt;sup&gt;2&lt;/sup&gt;</td>
-            <td>Usado en matemáticas o para indicar fechas como 1er.</td>
-        </tr>
-        <tr>
-            <td>&lt;mark&gt;</td>
-            <td>Resalta texto relevante.</td>
-            <td>&lt;mark&gt;Búsqueda encontrada&lt;/mark&gt;</td>
-            <td>Visualmente se muestra con un fondo amarillo.</td>
-        </tr>
-        <tr>
-            <td>&lt;del&gt;</td>
-            <td>Texto eliminado.</td>
-            <td>&lt;del&gt;$20&lt;/del&gt; $15</td>
-            <td>Muestra cambios en un documento.</td>
-        </tr>
-        <tr>
-            <td>&lt;ins&gt;</td>
-            <td>Texto insertado.</td>
-            <td>&lt;ins&gt;Nuevo producto&lt;/ins&gt;</td>
-            <td>Complementa a &lt;del&gt; para mostrar ediciones.</td>
-        </tr>
-    </table>
-    
-    <h2><center>5. Enlaces e Hipervínculos</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;a&gt;</td>
-            <td>Crea un hipervínculo.</td>
-            <td>&lt;a href="https://example.com"&gt;Ir al sitio&lt;/a&gt;</td>
-            <td>Usa target="_blank" para abrir el enlace en una nueva pestaña.</td>
-        </tr>
-        <tr>
-            <td>&lt;area&gt;</td>
-            <td>Define un área en un mapa de imagen.</td>
-            <td>&lt;area shape="rect" coords="34,44,270,350" href="computadora.htm"&gt;</td>
-            <td>Siempre debe estar dentro de la etiqueta &lt;map&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;map&gt;</td>
-            <td>Define un mapa de imagen del lado del cliente.</td>
-            <td>&lt;map name="planetmap"&gt;&lt;/map&gt;</td>
-            <td>Se utiliza junto con la etiqueta &lt;img&gt; y el atributo usemap.</td>
-        </tr>
-    </table>
-    
-    <h2><center>6. Imágenes y Multimedia</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;img&gt;</td>
-            <td>Inserta una imagen.</td>
-            <td>&lt;img src="foto.jpg" alt="Descripción de la foto"&gt;</td>
-            <td>El atributo alt es obligatorio para la accesibilidad.</td>
-        </tr>
-        <tr>
-            <td>&lt;figure&gt;</td>
-            <td>Agrupa contenido autónomo (imagen, vídeo, etc.).</td>
-            <td>&lt;figure&gt;&lt;img src="..."&gt;&lt;figcaption&gt;...&lt;/figcaption&gt;&lt;/figure&gt;</td>
-            <td>Mejora la semántica al agrupar contenido y su leyenda.</td>
-        </tr>
-        <tr>
-            <td>&lt;figcaption&gt;</td>
-            <td>Leyenda para &lt;figure&gt;.</td>
-            <td>&lt;figcaption&gt;Retrato familiar&lt;/figcaption&gt;</td>
-            <td>Es opcional, pero útil para describir el contenido.</td>
-        </tr>
-        <tr>
-            <td>&lt;picture&gt;</td>
-            <td>Contenedor para múltiples fuentes de imagen para diseño adaptable.</td>
-            <td>&lt;picture&gt; &lt;source media="..." srcset="..."&gt; &lt;img src="..."&gt; &lt;/picture&gt;</td>
-            <td>Ideal para diseño responsivo.</td>
-        </tr>
-        <tr>
-            <td>&lt;video&gt;</td>
-            <td>Inserta un reproductor de vídeo.</td>
-            <td>&lt;video controls&gt;&lt;source src="vid.mp4"&gt;&lt;/video&gt;</td>
-            <td>Soporta subtítulos con la etiqueta &lt;track&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;audio&gt;</td>
-            <td>Inserta un reproductor de audio.</td>
-            <td>&lt;audio controls&gt;&lt;source src="sonido.mp3"&gt;&lt;/audio&gt;</td>
-            <td>Formatos comunes son MP3, WAV, OGG.</td>
-        </tr>
-        <tr>
-            <td>&lt;source&gt;</td>
-            <td>Fuente alternativa para &lt;audio&gt; o &lt;video&gt;.</td>
-            <td>&lt;source src="video.webm" type="video/webm"&gt;</td>
-            <td>Permite compatibilidad multiformato.</td>
-        </tr>
-        <tr>
-            <td>&lt;track&gt;</td>
-            <td>Agrega subtítulos o descripciones a un vídeo.</td>
-            <td>&lt;track kind="subtitles" srclang="es" src="sub.vtt"&gt;</td>
-            <td>Requiere un archivo `.vtt`.</td>
-        </tr>
-        <tr>
-            <td>&lt;canvas&gt;</td>
-            <td>Área para dibujar gráficos con JavaScript.</td>
-            <td>&lt;canvas id="lienzo"&gt;&lt;/canvas&gt;</td>
-            <td>Usado en juegos y visualizaciones de datos.</td>
-        </tr>
-        <tr>
-            <td>&lt;svg&gt;</td>
-            <td>Gráfico vectorial incrustado.</td>
-            <td>&lt;svg width="100" height="100"&gt;&lt;circle cx="50" cy="50" r="40"/&gt;&lt;/svg&gt;</td>
-            <td>Los gráficos vectoriales son escalables y editables con CSS/JS.</td>
-        </tr>
-        <tr>
-            <td>&lt;embed&gt;</td>
-            <td>Incluye contenido externo (complementos).</td>
-            <td>&lt;embed src="flash.swf"&gt;</td>
-            <td>Obsoleto en muchos casos debido a problemas de seguridad y compatibilidad.</td>
-        </tr>
-        <tr>
-            <td>&lt;object&gt;</td>
-            <td>Inserta objetos externos (PDFs, applets).</td>
-            <td>&lt;object data="doc.pdf" type="application/pdf"&gt;&lt;/object&gt;</td>
-            <td>Alternativa a &lt;iframe&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;param&gt;</td>
-            <td>Define parámetros para &lt;object&gt;.</td>
-            <td>&lt;param name="autoplay" value="true"&gt;</td>
-            <td>Solo se usa dentro de la etiqueta &lt;object&gt;.</td>
-        </tr>
-    </table>
-    
-    <h2><center>7. Listas</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;ul&gt;</td>
-            <td>Lista desordenada (viñetas).</td>
-            <td>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</td>
-            <td>Para listas donde el orden no importa.</td>
-        </tr>
-        <tr>
-            <td>&lt;ol&gt;</td>
-            <td>Lista ordenada (números, letras).</td>
-            <td>&lt;ol start="3"&gt;&lt;li&gt;Primero&lt;/li&gt;&lt;/ol&gt;</td>
-            <td>Usa type="A" o type="I" para cambiar el formato.</td>
-        </tr>
-        <tr>
-            <td>&lt;li&gt;</td>
-            <td>Elemento de lista.</td>
-            <td>&lt;li&gt;Elemento&lt;/li&gt;</td>
-            <td>Siempre debe estar dentro de &lt;ul&gt; o &lt;ol&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;dl&gt;</td>
-            <td>Lista de definiciones.</td>
-            <td>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición&lt;/dd&gt;&lt;/dl&gt;</td>
-            <td>Para glosarios o listas de preguntas y respuestas.</td>
-        </tr>
-        <tr>
-            <td>&lt;dt&gt;</td>
-            <td>Término en una lista de definiciones.</td>
-            <td>&lt;dt&gt;HTML&lt;/dt&gt;</td>
-            <td>Parte de una lista de definiciones &lt;dl&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;dd&gt;</td>
-            <td>Definición en una lista de definiciones.</td>
-            <td>&lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;</td>
-            <td>Describe el término &lt;dt&gt;.</td>
-        </tr>
-    </table>
-    
-    <h2><center>8. Formularios e Interacción</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;form&gt;</td>
-            <td>Contenedor de formulario.</td>
-            <td>&lt;form action="/enviar" method="post"&gt;...&lt;/form&gt;</td>
-            <td>El atributo method puede ser GET o POST.</td>
-        </tr>
-        <tr>
-            <td>&lt;input&gt;</td>
-            <td>Campo de entrada (texto, email, etc.).</td>
-            <td>&lt;input type="email" placeholder="tú@ejemplo.com"&gt;</td>
-            <td>Tiene muchos tipos como: text, password, date, file, etc.</td>
-        </tr>
-        <tr>
-            <td>&lt;textarea&gt;</td>
-            <td>Área de texto multilínea.</td>
-            <td>&lt;textarea rows="5"&gt;Comentario&lt;/textarea&gt;</td>
-            <td>Ideal para entradas de texto largas.</td>
-        </tr>
-        <tr>
-            <td>&lt;label&gt;</td>
-            <td>Etiqueta asociada a un campo.</td>
-            <td>&lt;label for="nombre"&gt;Nombre&lt;/label&gt;</td>
-            <td>Mejora la accesibilidad al asociar el texto con su campo de entrada.</td>
-        </tr>
-        <tr>
-            <td>&lt;button&gt;</td>
-            <td>Botón interactivo.</td>
-            <td>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</td>
-            <td>Es preferible a &lt;input type="button"&gt; por su flexibilidad.</td>
-        </tr>
-        <tr>
-            <td>&lt;select&gt;</td>
-            <td>Menú desplegable.</td>
-            <td>&lt;select&gt;&lt;option&gt;Rojo&lt;/option&gt;&lt;/select&gt;</td>
-            <td>Se usa para selecciones de una o varias opciones.</td>
-        </tr>
-        <tr>
-            <td>&lt;option&gt;</td>
-            <td>Opción dentro de &lt;select&gt;.</td>
-            <td>&lt;option value="es"&gt;Español&lt;/option&gt;</td>
-            <td>El atributo value es lo que se envía con el formulario.</td>
-        </tr>
-        <tr>
-            <td>&lt;optgroup&gt;</td>
-            <td>Grupo de opciones.</td>
-            <td>&lt;optgroup label="Frutas"&gt;&lt;option&gt;Manzana&lt;/option&gt;&lt;/optgroup&gt;</td>
-            <td>Organiza menús desplegables largos.</td>
-        </tr>
-        <tr>
-            <td>&lt;datalist&gt;</td>
-            <td>Opciones sugeridas para &lt;input&gt;.</td>
-            <td>&lt;input list="colores"&gt;&lt;datalist id="colores"&gt;&lt;option&gt;Rojo&lt;/option&gt;&lt;/datalist&gt;</td>
-            <td>Funciona como autocompletado sin restringir la entrada.</td>
-        </tr>
-        <tr>
-            <td>&lt;fieldset&gt;</td>
-            <td>Agrupa campos relacionados.</td>
-            <td>&lt;fieldset&gt;&lt;legend&gt;Login&lt;/legend&gt;...&lt;/fieldset&gt;</td>
-            <td>Mejora la accesibilidad y la estructura del formulario.</td>
-        </tr>
-        <tr>
-            <td>&lt;legend&gt;</td>
-            <td>Título de un &lt;fieldset&gt;.</td>
-            <td>&lt;legend&gt;Datos personales&lt;/legend&gt;</td>
-            <td>Debe ser el primer elemento dentro de &lt;fieldset&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;output&gt;</td>
-            <td>Muestra el resultado de un cálculo.</td>
-            <td>&lt;output name="total"&gt;150&lt;/output&gt;</td>
-            <td>Útil para mostrar valores generados por JavaScript.</td>
-        </tr>
-        <tr>
-            <td>&lt;progress&gt;</td>
-            <td>Barra de progreso.</td>
-            <td>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</td>
-            <td>Para indicar el progreso de una tarea.</td>
-        </tr>
-        <tr>
-            <td>&lt;meter&gt;</td>
-            <td>Medida dentro de un rango.</td>
-            <td>&lt;meter min="0" max="100" value="80"&gt;Alto&lt;/meter&gt;</td>
-            <td>No es para progreso, sino para un nivel (ej. uso de batería).</td>
-        </tr>
-    </table>
-    
-    <h2><center>9. Elementos Semánticos HTML5 (Secciones)</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;header&gt;</td>
-            <td>Cabecera de página o sección.</td>
-            <td>&lt;header&gt;&lt;h1&gt;Logo&lt;/h1&gt;&lt;/header&gt;</td>
-            <td>Puede usarse varias veces en un documento.</td>
-        </tr>
-        <tr>
-            <td>&lt;nav&gt;</td>
-            <td>Navegación principal.</td>
-            <td>&lt;nav&gt;&lt;a href="/"&gt;Inicio&lt;/a&gt;&lt;/nav&gt;</td>
-            <td>Se usa para agrupar los enlaces principales.</td>
-        </tr>
-        <tr>
-            <td>&lt;main&gt;</td>
-            <td>Contenido principal único.</td>
-            <td>&lt;main&gt;&lt;article&gt;...&lt;/article&gt;&lt;/main&gt;</td>
-            <td>Solo puede haber una etiqueta &lt;main&gt; por página.</td>
-        </tr>
-        <tr>
-            <td>&lt;article&gt;</td>
-            <td>Contenido independiente (blog, noticia).</td>
-            <td>&lt;article&gt;&lt;h2&gt;Título del post&lt;/h2&gt;&lt;/article&gt;</td>
-            <td>Es autocontenido y reutilizable.</td>
-        </tr>
-        <tr>
-            <td>&lt;section&gt;</td>
-            <td>Sección temática.</td>
-            <td>&lt;section&gt;&lt;h2&gt;Productos&lt;/h2&gt;&lt;/section&gt;</td>
-            <td>Debe tener un encabezado para ser semánticamente correcto.</td>
-        </tr>
-        <tr>
-            <td>&lt;aside&gt;</td>
-            <td>Contenido tangencial (barra lateral, anuncio).</td>
-            <td>&lt;aside&gt;&lt;p&gt;Promoción&lt;/p&gt;&lt;/aside&gt;</td>
-            <td>Relacionado con el contenido principal, pero no central.</td>
-        </tr>
-        <tr>
-            <td>&lt;footer&gt;</td>
-            <td>Pie de página o sección.</td>
-            <td>&lt;footer&gt;© 2025 Empresa&lt;/footer&gt;</td>
-            <td>Puede contener información de contacto y enlaces legales.</td>
-        </tr>
-        <tr>
-            <td>&lt;address&gt;</td>
-            <td>Información de contacto del autor.</td>
-            <td>&lt;address&gt;Email: info@example.com&lt;/address&gt;</td>
-            <td>Solo se usa en el contexto de información de contacto.</td>
-        </tr>
-    </table>
-    
-    <h2><center>10. Tablas</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;table&gt;</td>
-            <td>Define una tabla.</td>
-            <td>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Celda&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</td>
-            <td>Se usa para datos estructurados, no para diseño.</td>
-        </tr>
-        <tr>
-            <td>&lt;caption&gt;</td>
-            <td>Título de la tabla.</td>
-            <td>&lt;caption&gt;Lista de precios&lt;/caption&gt;</td>
-            <td>Mejora la accesibilidad.</td>
-        </tr>
-        <tr>
-            <td>&lt;thead&gt;</td>
-            <td>Encabezado de la tabla.</td>
-            <td>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</td>
-            <td>Agrupa las filas de encabezado.</td>
-        </tr>
-        <tr>
-            <td>&lt;tbody&gt;</td>
-            <td>Cuerpo de la tabla.</td>
-            <td>&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Lápiz&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</td>
-            <td>Contenido principal de la tabla.</td>
-        </tr>
-        <tr>
-            <td>&lt;tfoot&gt;</td>
-            <td>Pie de la tabla (totales).</td>
-            <td>&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;</td>
-            <td>Puede mostrarse visualmente en la parte superior.</td>
-        </tr>
-        <tr>
-            <td>&lt;tr&gt;</td>
-            <td>Fila de la tabla.</td>
-            <td>&lt;tr&gt;&lt;td&gt;Producto&lt;/td&gt;&lt;td&gt;$5&lt;/td&gt;&lt;/tr&gt;</td>
-            <td>Debe ir dentro de &lt;thead&gt;, &lt;tbody&gt; o &lt;tfoot&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;th&gt;</td>
-            <td>Celda de encabezado.</td>
-            <td>&lt;th scope="col"&gt;Precio&lt;/th&gt;</td>
-            <td>El atributo scope mejora la experiencia para los lectores de pantalla.</td>
-        </tr>
-        <tr>
-            <td>&lt;td&gt;</td>
-            <td>Celda de datos.</td>
-            <td>&lt;td&gt;Valor&lt;/td&gt;</td>
-            <td>Bloque básico de contenido en una tabla.</td>
-        </tr>
-        <tr>
-            <td>&lt;colgroup&gt;</td>
-            <td>Agrupa columnas.</td>
-            <td>&lt;colgroup&gt;&lt;col span="2"&gt;&lt;/colgroup&gt;</td>
-            <td>Útil para aplicar estilos a varias columnas a la vez.</td>
-        </tr>
-        <tr>
-            <td>&lt;col&gt;</td>
-            <td>Define propiedades de una columna.</td>
-            <td>&lt;col width="100"&gt;</td>
-            <td>Usado dentro de &lt;colgroup&gt;.</td>
-        </tr>
-    </table>
-    
-    <h2><center>11. Otras Etiquetas Útiles y Avanzadas</center></h2>
-    <table border="1">
-        <tr>
-            <th>Etiqueta</th>
-            <th>Descripción</th>
-            <th>Ejemplo de Uso</th>
-            <th>Elemento Adicional</th>
-        </tr>
-        <tr>
-            <td>&lt;blockquote&gt;</td>
-            <td>Cita larga con sangría.</td>
-            <td>&lt;blockquote cite="https://example.com/fuente"&gt;...&lt;/blockquote&gt;</td>
-            <td>El atributo cite se usa para la fuente.</td>
-        </tr>
-        <tr>
-            <td>&lt;q&gt;</td>
-            <td>Cita corta en línea.</td>
-            <td>&lt;q&gt;Cita breve&lt;/q&gt;</td>
-            <td>El navegador añade las comillas automáticamente.</td>
-        </tr>
-        <tr>
-            <td>&lt;cite&gt;</td>
-            <td>Título de una obra.</td>
-            <td>&lt;cite&gt;La Odisea&lt;/cite&gt;</td>
-            <td>No es una cita textual, sino la referencia a la obra.</td>
-        </tr>
-        <tr>
-            <td>&lt;abbr&gt;</td>
-            <td>Abreviatura con explicación.</td>
-            <td>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</td>
-            <td>Importante para la accesibilidad, ya que el lector de pantalla puede leer el título.</td>
-        </tr>
-        <tr>
-            <td>&lt;time&gt;</td>
-            <td>Fecha u hora.</td>
-            <td>&lt;time datetime="2025-04-05"&gt;5 de abril&lt;/time&gt;</td>
-            <td>Ayuda a los motores de búsqueda a entender el contenido de la fecha.</td>
-        </tr>
-        <tr>
-            <td>&lt;data&gt;</td>
-            <td>Asocia contenido con valor legible por máquina.</td>
-            <td>&lt;data value="1005"&gt;Producto X&lt;/data&gt;</td>
-            <td>Una alternativa moderna a los microdatos.</td>
-        </tr>
-        <tr>
-            <td>&lt;wbr&gt;</td>
-            <td>Ruptura de línea opcional.</td>
-            <td>super&lt;wbr&gt;extraordinario</td>
-            <td>Sugiere dónde partir una palabra muy larga.</td>
-        </tr>
-        <tr>
-            <td>&lt;bdi&gt;</td>
-            <td>Aísla texto con dirección diferente (RTL/LTR).</td>
-            <td>&lt;bdi&gt;مرحبا&lt;/bdi&gt;</td>
-            <td>Útil para la internacionalización y textos que combinan idiomas de izquierda a derecha y viceversa.</td>
-        </tr>
-        <tr>
-            <td>&lt;bdo&gt;</td>
-            <td>Cambia la dirección del texto.</td>
-            <td>&lt;bdo dir="rtl"&gt;Texto&lt;/bdo&gt;</td>
-            <td>El atributo dir puede ser "ltr" (left-to-right) o "rtl" (right-to-left).</td>
-        </tr>
-        <tr>
-            <td>&lt;ruby&gt;</td>
-            <td>Anotaciones para idiomas asiáticos.</td>
-            <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;/rt&gt;&lt;/ruby&gt;</td>
-            <td>Usado comúnmente en japonés y chino para la pronunciación.</td>
-        </tr>
-        <tr>
-            <td>&lt;rt&gt;</td>
-            <td>Pronunciación o anotación para &lt;ruby&gt;.</td>
-            <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;/rt&gt;&lt;/ruby&gt;</td>
-            <td>Parte esencial de la estructura &lt;ruby&gt;.</td>
-        </tr>
-        <tr>
-            <td>&lt;rp&gt;</td>
-            <td>Fallback para navegadores sin soporte &lt;ruby&gt;.</td>
-            <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;rp&gt;(&lt;/rp&gt;&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</td>
-            <td>Proporciona compatibilidad para navegadores antiguos.</td>
-        </tr>
-        <tr>
-            <td>&lt;template&gt;</td>
-            <td>Contenido inactivo para clonar con JS.</td>
-            <td>&lt;template&gt;&lt;p&gt;Clonable&lt;/p&gt;&lt;/template&gt;</td>
-            <td>No se muestra en la página hasta que se activa con JavaScript.</td>
-        </tr>
-        <tr>
-            <td>&lt;slot&gt;</td>
-            <td>Punto de inserción en componentes web.</td>
-            <td>&lt;slot name="titulo"&gt;&lt;/slot&gt;</td>
-            <td>Para componentes reutilizables.</td>
-        </tr>
-        <tr>
-            <td>&lt;iframe&gt;</td>
-            <td>Marco incrustado (página dentro de otra).</td>
-            <td>&lt;iframe src="https://example.com"&gt;&lt;/iframe&gt;</td>
-            <td>Utiliza los atributos title y sandbox para seguridad.</td>
-        </tr>
-        <tr>
-            <td>&lt;details&gt;</td>
-            <td>Widget plegable.</td>
-            <td>&lt;details&gt;&lt;summary&gt;Más info&lt;/summary&gt;Detalles aquí.&lt;/details&gt;</td>
-            <td>Es interactivo sin necesidad de usar JavaScript.</td>
-        </tr>
-        <tr>
-            <td>&lt;summary&gt;</td>
-            <td>Título de &lt;details&gt;.</td>
-            <td>&lt;summary&gt;Haz clic&lt;/summary&gt;</td>
-            <td>Controla la apertura y cierre del contenido.</td>
-        </tr>
-        <tr>
-            <td>&lt;dialog&gt;</td>
-            <td>Cuadro de diálogo modal.</td>
-            <td>&lt;dialog open&gt;Mensaje&lt;/dialog&gt;</td>
-            <td>Controlado con el método .showModal() en JavaScript.</td>
-        </tr>
-        <tr>
-            <td>&lt;kbd&gt;</td>
-            <td>Define una entrada de teclado.</td>
-            <td>&lt;p&gt;Presiona &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;C&lt;/kbd&gt; para copiar.&lt;/p&gt;</td>
-            <td>Útil para mostrar atajos de teclado en la documentación.</td>
-        </tr>
-        <tr>
-            <td>&lt;samp&gt;</td>
-            <td>Define una salida de muestra de un programa.</td>
-            <td>&lt;p&gt;El mensaje de error es: &lt;samp&gt;Archivo no encontrado&lt;/samp&gt;.&lt;/p&gt;</td>
-            <td>Se utiliza para mostrar texto de salida de un sistema informático.</td>
-        </tr>
-        <tr>
-            <td>&lt;dfn&gt;</td>
-            <td>Especifica el término que se está definiendo.</td>
-            <td>&lt;p&gt;HTML es un &lt;dfn&gt;lenguaje de marcado&lt;/dfn&gt;.&lt;/p&gt;</td>
-            <td>Ayuda a los navegadores a entender el propósito de la palabra.</td>
-        </tr>
-        <tr>
-            <td>&lt;var&gt;</td>
-            <td>Define una variable en una expresión matemática o de programación.</td>
-            <td>&lt;p&gt;El área del círculo es &lt;var&gt;A&lt;/var&gt; = π&lt;var&gt;r&lt;/var&gt;&lt;sup&gt;2&lt;/sup&gt;.&lt;/p&gt;</td>
-            <td>Generalmente se muestra en cursiva.</td>
-        </tr>
-        <tr>
-            <td>&lt;s&gt;</td>
-            <td>Define texto que ya no es correcto o relevante.</td>
-            <td>&lt;s&gt;20% de descuento&lt;/s&gt;</td>
-            <td>Se utiliza para indicar que un texto ha sido tachado.</td>
-        </tr>
-        <tr>
-            <td>&lt;pre&gt;</td>
-            <td>Define texto preformateado, preservando espacios y saltos de línea.</td>
-            <td>&lt;pre&gt;Texto   con espacios&lt;/pre&gt;</td>
-            <td>Útil para mostrar código o texto con formato específico.</td>
-        </tr>
-        <tr>
-            <td>&lt;code&gt;</td>
-            <td>Define un fragmento de código de computadora.</td>
-            <td>&lt;code&gt;var x = 5;&lt;/code&gt;</td>
-            <td>Usar dentro de &lt;pre&gt; para código multilínea.</td>
-        </tr>
-    </table>
+    </section>
+     <footer>
+      <hr>
+        <center>
+        <p><strong>HTML  creada por Reynaldo Rodriguez.</strong></p>
+            </center>
+                <hr>
+    </footer>
 </body>
 </html>
